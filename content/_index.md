@@ -16,13 +16,10 @@ haben wir eine Google-Gruppe eingerichtet: [JUG Ingolstadt | Ankündigungen](htt
 
 ## [Gemütlicher Java-Treff]({{< ref "/page/java-treff.md" >}})
 
-### Dienstag, 11. August 2026 - 18:30 Uhr
-### Ort: [Grillen beim Segelheim MBB SG - Manching Sektion Segeln](https://maps.app.goo.gl/zFJ1944kx7y6QrBS6), [PH35+W2, 85290 Geisenfeld](https://maps.app.goo.gl/zFJ1944kx7y6QrBS6)
+### Dienstag, 8. Dezember 2026 - 18:30 Uhr
+### Ort: [BOB's Rock & Bowl Ingolstadt](https://bobs.de/standorte/bobs-rock-bowl-ingolstadt/)
 
-Bitte Grillgut und Geschirr selbst mitbringen.
-Brot, Beilagen und Getränke werden von uns gestellt. Bitte gebt uns daher kurz Bescheid (über WhatsApp, E-Mail, o.ä.), damit wir genügend Beilagen besorgen können.
-
-Denkt bitte auch an eine Decke zum Sitzen und Badesachen, falls ihr ins Wasser möchtet!
+Gemütlicher Jahresausklang mit Bowling, Pizza und Burger. Bowling started direkt um 18:30 Uhr, also pünktlich sein!
 
 ---
 
